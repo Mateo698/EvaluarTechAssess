@@ -55,12 +55,6 @@ src/
 
 The application will start on `http://localhost:8080`.
 
-### Run with Docker
-```bash
-docker compose up --build
-```
-
----
 
 ## Configuration
 
